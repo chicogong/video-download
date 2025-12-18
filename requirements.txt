@@ -1,0 +1,16 @@
+# FastAPI and server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.18
+
+# Video download
+yt-dlp==2024.12.13
+
+# Tencent Cloud COS
+cos-python-sdk-v5==1.9.31
+
+# Configuration
+pydantic-settings==2.7.0
+
+# HTTP client
+httpx==0.28.1
